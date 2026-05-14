@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>پڕۆفایل - KurdStream</title>
+</head>
+<body class="bg-[#0b0c10] text-white font-sans">
+
+    <!-- بەشی سەرەوە: کەرەستەکانی پڕۆفایل -->
+    <div class="relative w-full h-48 bg-gradient-to-b from-gray-700 to-gray-900">
+        <!-- وێنەی پڕۆفایل (ئەو بازنە شینەی کە پیتی D تێدایە) -->
+        <div class="absolute -bottom-10 right-6">
+            <div class="w-24 h-24 bg-blue-600 rounded-full border-4 border-[#0b0c10] flex items-center justify-center text-4xl font-bold">
+                D
+            </div>
+        </div>
+        
+        <!-- دوگمەی ڕێکخستن -->
+        <div class="absolute bottom-4 left-4">
+            <button class="bg-gray-800/60 hover:bg-gray-700 px-4 py-1 rounded-full text-xs flex items-center gap-2 border border-gray-600">
+                <span>⚙️</span> ڕێکخستنی هەژمار
+            </button>
+        </div>
+    </div>
+
+    <!-- زانیارییەکانی بەکارهێنەر -->
+    <div class="mt-12 px-6 text-right">
+        <h1 class="text-2xl font-bold">Diar</h1>
+        <div class="flex justify-end gap-6 mt-2 text-gray-400 text-sm">
+            <span>0 شوێنکەوتووان</span>
+            <span>0 شوێنکەوتن</span>
+        </div>
+    </div>
+
+    <!-- مینیوی بەشەکان (Tabs) -->
+    <div class="mt-8 border-b border-gray-800">
+        <div class="flex justify-around text-sm font-medium pb-2 overflow-x-auto">
+            <button class="text-gray-400">شوێنکەوتنەکان</button>
+            <button class="text-gray-400">بینینی دواتر</button>
+            <button class="text-gray-400">دڵخوازەکان</button>
+            <button class="text-white border-b-2 border-white pb-2 px-2">پێداچوونەوەکان</button>
+        </div>
+    </div>
+
+    <!-- ناوەڕۆکی بەتاڵ (ئەو پۆپکۆڕنەی ناو وێنەکە) -->
+    <div class="flex flex-col items-center justify-center py-20 opacity-80">
+        <div class="text-8xl mb-4">🍿</div>
+        <p class="text-gray-400 text-lg font-medium">Diar هیچ پێداچوونەوەیەکی نەنووسیوە</p>
+    </div>
+
+    <!-- مینیوی خوارەوە (Bottom Navigation) -->
+    <div class="fixed bottom-0 w-full bg-[#0b0c10] border-t border-gray-800 flex justify-around py-3 text-[10px] text-gray-500">
+        <div class="flex flex-col items-center gap-1"><span>🎬</span><span>فیلم</span></div>
+        <div class="flex flex-col items-center gap-1"><span>📺</span><span>زنجیرە</span></div>
+        <div class="flex flex-col items-center gap-1 text-red-500"><span>🏠</span><span>سەرەتا</span></div>
+        <div class="flex flex-col items-center gap-1"><span>📚</span><span>زنجیرە فیلم</span></div>
+        <div class="flex flex-col items-center gap-1"><span>📖</span><span>مانگا</span></div>
+    </div>
+
+</body>
+</html>
+
